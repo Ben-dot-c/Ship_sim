@@ -68,17 +68,17 @@ To run one agent in a window of its own, open a terminal in this folder and use:
 claude --agent engineer --name engineer --worktree engineer
 ```
 
-## Your first exercise
+## The opening meeting
 
-Type this in the `lead` pane:
+The first thing to do with the team is the all-hands kickoff. Read `docs/kickoff.md` beforehand and change the opening words to suit you. When you're ready, type this in the `lead` pane:
 
-> Read the game brief. Then ask each teammate to introduce themselves in two sentences and say what they would need to know before starting. Summarise their answers for me.
+```text
+/kickoff
+```
 
-Watch the messages arrive in the other panes and the answers come back. No files change, so it is a safe way to see how they talk.
+`lead` gives everyone the brief, collects their first thoughts, takes you through the big decisions one at a time, and ends with a short plan for you to approve. Nobody builds anything until you say yes.
 
-Next, try a small real job:
-
-> Ask the artist for three simple top-down looks for the starter ship, and ask the engineer to compare three ways we could build this game. Have QA check the artist's files open properly. Show me your plan first.
+You'll see the messages arrive in the other panes and the answers come back to `lead`. You can type in any pane during the meeting if you want to ask someone something directly.
 
 ## What happens to a task
 

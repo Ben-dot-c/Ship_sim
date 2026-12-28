@@ -20,7 +20,7 @@ A simulator reminiscent of Project Zomboid, set in space. The player starts alon
 
 Don't build these without a yes from Ben.
 
-- The view is 2D from above, with the same character walking around the ship, stations and wrecks.
+- The same character walks around the ship, stations and wrecks.
 - The survival needs are oxygen, power, fuel, food and injuries, and parts of the ship break.
 - Other ships are drifting and empty, and hold supplies. The small hold forces choices about what to take.
 - Skills improve with use, and the ship can be repaired, upgraded or replaced.
@@ -32,6 +32,7 @@ Walk around the starter ship, fly to one drifting ship, dock, go aboard, bring b
 
 ## Open questions
 
+- Is the view straight top-down, or isometric? Ben likes the isometric style of Project Zomboid but wants this game to have its own look. Isometric art can be drawn in 2D, so it doesn't need 3D modelling.
 - Is death permanent?
 - Is flying hands-on, or does the player choose a destination?
 - Does it run in a browser or as a desktop app?

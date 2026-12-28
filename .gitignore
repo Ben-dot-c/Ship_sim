@@ -27,7 +27,6 @@ cmake_install.cmake
 *.dll
 *.exe
 *.out
-*.md
 *.drawio
 
 # Compiled Python
@@ -54,3 +53,7 @@ Save_Games/
 .env
 .local
 QandA.txt
+
+# Agent working copies
+.claude/worktrees/
+.claude/settings.local.json
